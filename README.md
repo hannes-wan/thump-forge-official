@@ -1,17 +1,17 @@
 # Thump Forge
 
 [![Community Edition: Free](https://img.shields.io/badge/Community_Edition-Free-16a34a?style=for-the-badge)](https://hannes-software.com/thump-forge/download/)
-[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/thump-forge/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/thump-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/thump-forge/)
+[![Linux](https://img.shields.io/badge/Linux-Desktop-f59e0b?style=flat-square&logo=linux)](https://hannes-software.com/thump-forge/download/) [![Windows](https://img.shields.io/badge/Windows-Desktop-2563eb?style=flat-square&logo=windows)](https://hannes-software.com/thump-forge/download/) [![macOS](https://img.shields.io/badge/macOS-Desktop-64748b?style=flat-square&logo=apple)](https://hannes-software.com/thump-forge/download/) [![Local first](https://img.shields.io/badge/Workflow-Local--first-7c3aed?style=flat-square)](https://hannes-software.com/thump-forge/)
 
-> Shape mix-ready bass tone in a native low-latency 12-module standalone rack and DAW VST3 plugin.
+> Shape punchy bass tone in one live standalone & VST3 rack.
 
-Free Community Edition bass amp sim VST3 software and 12-module standalone effects rack with parallel compression, Vintage SVT preamp, and 5-string BEADG tuner.
+Free Community Edition bass amp sim VST3 software and 12-module standalone rack — parallel compression, Vintage SVT preamp, 32 factory voices, and 5-string BEADG tuner.
 
-Reorder twelve bass-focused modules from parallel compression and four preamp voicings to four-band EQ, cabinet color, and output peak protection. Run it standalone on Windows or Linux, or load the same zero-latency rack as a VST3 plugin.
+Reorder twelve bass-focused modules—from parallel compression and four preamp voicings to four-band EQ, cabinet color, and output peak protection. Run it standalone or load it as a DAW VST3 plugin across Windows, macOS, and Linux.
 
-**Thump Forge Community Edition is free to download and use.** Standalone Windows and Linux app, zero-latency VST3 plugin, all twelve bass modules, 32 factory voices, 5-string BEADG tuner, and Demo riff free forever.
+**Thump Forge Community Edition is free to download and use.** Standalone Windows, macOS, and Linux app, low-latency VST3 plugin, all twelve bass modules, 32 factory voices, 5-string BEADG tuner, and Demo riff free forever.
 
-[Download Community Edition](https://hannes-software.com/thump-forge/download/) · [Product guide](https://hannes-software.com/thump-forge/) · [Help](https://hannes-software.com/thump-forge/help/) · [Report a bug](https://github.com/hannes-wan/thump-forge-official/issues/new?template=bug_report.yml)
+[Download Community Edition](https://hannes-software.com/thump-forge/download/) · [Watch demo](https://hannes-software.com/watch/thump-forge/) · [Product guide](https://hannes-software.com/thump-forge/) · [Help](https://hannes-software.com/thump-forge/help/) · [Report a bug](https://github.com/hannes-wan/thump-forge-official/issues/new?template=bug_report.yml)
 
 ## Download Thump Forge 0.1.4
 
@@ -28,17 +28,18 @@ Checksums, installation notes, and the complete platform matrix live on the [off
 
 - **Windows:** Windows 10 or Windows 11 on x64.
 - **Linux:** a mainstream x64 distribution with glibc 2.35 or newer, such as Ubuntu 22.04+, Debian 12+, Fedora, or openSUSE (AppImage, DEB, and RPM packages).
+- **macOS:** a current 64-bit macOS release.
 - **Disk space:** a few hundred megabytes free for the application and its bundled resources.
 
 ## Why Thump Forge exists
 
-Thump Forge is a native desktop bass amp simulator and VST3 effects rack built for bassists, producers, and mix engineers who want tight sub-bass weight, controllable midrange grit, and instant routing visibility on Windows x64 and Linux x64.
+Thump Forge is a native desktop bass amp simulator and VST3 effects rack built for bassists, producers, and mix engineers who want tight low-end weight, controllable midrange grit, and clear signal routing across Windows, macOS, and Linux.
 
 > **Edition boundary:** The technical sections below describe the complete product surface and can include optional licensed workflows. The exact free Community Edition scope is listed separately below.
 
 ### One bass rack from bedroom practice to final DAW print
 
-Thump Forge puts twelve dedicated bass processors, visual routing, and honest headroom metering into a single native desktop app and zero-latency VST3 plugin.
+Thump Forge puts twelve dedicated bass processors, visual routing, and honest headroom metering into a single native desktop app and low-latency VST3 plugin.
 
 ### Reorderable 12-module bass rack
 
@@ -52,9 +53,9 @@ Blend dry string attack against compressed sustain on an interactive knee curve,
 
 Carve Low 60 Hz, Low mid 250 Hz, High mid 900 Hz, High 4 kHz, and a sweepable high-pass filter over a live spectrum display, then finish with five bass cabinet voicings.
 
-### Standalone app, zero-latency VST3, and 5-string tuner
+### Standalone app, low-latency VST3, and 5-string tuner
 
-Practice with the standalone app, Demo riff audition loop, and pre-effects BEADG tuner, or drop the zero-latency VST3 plugin into a DAW track with project-embedded recall.
+Practice with the standalone app, Demo riff audition loop, and pre-effects BEADG tuner, or drop the low-latency VST3 plugin into a DAW track with project-embedded recall.
 
 ### Protect the low end while adding harmonic cut
 
@@ -65,7 +66,7 @@ Practice with the standalone app, Demo riff audition loop, and pre-effects BEADG
 ### Identical tone in standalone practice and DAW sessions
 
 - Run the native standalone application on Windows x64 or Linux x64 with selectable sample rates and low-latency audio buffers.
-- Drop the zero-latency VST3 plugin onto any bass track; every DAW project stores the full rack state independently without overwriting your personal Voices library.
+- Drop the low-latency VST3 plugin onto any bass track; every DAW project stores the full rack state independently without overwriting your personal Voices library.
 - Use the built-in Demo riff to audition voices and refine EQ before plugging in a bass, and check tuning any time on the pre-effects 5-string BEADG tuner.
 
 ### Full rack included in Community Edition, no subscription
@@ -75,7 +76,7 @@ Practice with the standalone app, Demo riff audition loop, and pre-effects BEADG
 
 ## Community Edition is genuinely useful
 
-- Standalone app & zero-latency VST3
+- Standalone app & low-latency VST3
 - All 12 bass modules & 32 factory voices
 - 5-string BEADG tuner & Demo riff
 
@@ -120,7 +121,7 @@ Thump Forge is a desktop workflow. Your working files stay on the machine unless
 
 ## Frequently asked questions
 
-> **Community scope:** Community Edition includes the standalone app, VST3 plugin, all 12 bass modules, 10 factory voices, 5-string tuner, and 3 free custom preset slots; unlimited custom voices require a licensed edition.
+> **Community scope:** Community Edition includes the standalone app, VST3 plugin, all 12 bass modules, 32 factory voices, 5-string BEADG tuner, and 3 free custom preset slots; unlimited custom voices require a licensed edition.
 
 <details>
 <summary><strong>What is Thump Forge and which operating systems does it support?</strong></summary>
@@ -132,7 +133,7 @@ Thump Forge is a native bass amp simulator and 12-module effects rack built for 
 <details>
 <summary><strong>Does Thump Forge include both a standalone app and a DAW VST3 plugin?</strong></summary>
 
-Yes. Both the standalone application and the VST3 plugin run the exact same zero-latency DSP chain and UI. The standalone app connects directly to your audio interface for practice, while the VST3 plugin embeds its full rack state inside your DAW project.
+Yes. Both the standalone application and the VST3 plugin run the exact same low-latency DSP chain and UI. The standalone app connects directly to your audio interface for practice, while the VST3 plugin embeds its full rack state inside your DAW project.
 
 </details>
 
@@ -160,7 +161,7 @@ Yes. The built-in Tuner reads the dry instrument input before effects across 30 
 <details>
 <summary><strong>Which Thump Forge installer includes the DAW VST3 plugin?</strong></summary>
 
-Both the Windows x64 direct installer (.exe) and the Microsoft Store edition deploy the standalone app and the zero-latency Windows VST3 plugin, and the Linux x64 DEB, RPM, and AppImage packages include both the standalone bass rig and Linux VST3 support.
+Both the Windows x64 direct installer (.exe) and the Microsoft Store edition deploy the standalone app and the low-latency Windows VST3 plugin, and the Linux x64 DEB, RPM, and AppImage packages include both the standalone bass rig and Linux VST3 support.
 
 </details>
 
