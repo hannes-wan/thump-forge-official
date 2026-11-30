@@ -20,6 +20,7 @@ Reorder twelve bass-focused modules—from parallel compression and four preamp 
 | Linux x64 (APPIMAGE) | [thump-forge-0.1.4-linux-x64.AppImage](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.4/thump-forge-0.1.4-linux-x64.AppImage) | Portable Linux desktop package |
 | Linux x64 (DEB) | [thump-forge-0.1.4-linux-x64.deb](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.4/thump-forge-0.1.4-linux-x64.deb) | Debian, Ubuntu, Mint, and compatible systems |
 | Linux x64 (RPM) | [thump-forge-0.1.4-linux-x64.rpm](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.4/thump-forge-0.1.4-linux-x64.rpm) | Fedora, RHEL, openSUSE, and compatible systems |
+| macOS universal | [thump-forge-0.1.4-macos-universal.dmg](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.4/thump-forge-0.1.4-macos-universal.dmg) | macOS disk image |
 | Windows x64 | [thump-forge-0.1.4-windows-x64-setup.exe](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.4/thump-forge-0.1.4-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/thump-forge/download/).
