@@ -1,7 +1,7 @@
 **Thump Forge Community Edition is free to download and use.**
 
-Thump Forge 0.1.3 polishes the 12-module bass rack and VST3 plugin with precision rotary knob control, right-rail cockpit spacing, full 10-language UI sync, and Store-compliant hosted licensing.
+Thump Forge 0.1.4 upgrades the 12-module electric bass amp rack and VST3/AU plugin suite with unified mix-core master bus processing, resizable SplitPane ergonomics, and 10-language desktop parity.
 
-- Upgrades the unified license-ui-core modal with working hosted-VST3 browser launch on Website Direct and strict host-channel isolation when embedded inside Store hosts.
-- Refines rotary knob drag precision, right-rail Signal flow and Output spacing, and complete 10-language synchronization inside JamLoom and DAWs.
-- Synchronizes Linux, Windows, and macOS Universal installers and Store packages on version 0.1.3.
+- Integrates mix-core studio master bus processing and Audio Unit (au-core) parameter parity alongside the standalone 12-module bass rack and VST3 plugin.
+- Refines resizable SplitPane studio proportions, rotary knob drag ergonomics, and full 10-language localization across standalone and DAW host views.
+- Synchronizes native Rust desktop installers and Store packages on version 0.1.4.
