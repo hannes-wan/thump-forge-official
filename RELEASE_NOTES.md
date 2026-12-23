@@ -1,8 +1,8 @@
 **Thump Forge Community Edition is free to download and use.**
 
-Thump Forge 0.1.12: Unclipped Octave controls at 960px, clickless bypass & VST3 stability.
+Thump Forge 0.1.13: FL Studio VST3 & Apple Silicon Logic Pro Audio Unit bass preamp stability.
 
-- Added top clearance inside the expanded bass preamp Octave module so Transpose and Crossover controls stay crisp and unclipped at 960x640 across standalone and VST3 builds.
-- Fixed pure VST3 plugin history wiring, verified 5 ms clickless stereo bypass signal flow, balanced preset loudness, and unified host language locking.
+- Hardened bass preamp, SVT tone stack, and compressor VST3 host pointer alignment for FL Studio, added scoped hardware FTZ/DAZ real-time denormal guards, and eliminated steady-state Win32 UI frame allocations.
+- Fixed Apple Silicon Logic Pro out-of-process Audio Unit default window sizing, real-time audio lock initialization, and unfocused floating-window clicks across standalone, cabinet, EQ, tuner, and parallel low-latency signal flow presets.
 
 For features and platform downloads, see the official [Thump Forge product page](https://hannes-software.com/thump-forge/).
