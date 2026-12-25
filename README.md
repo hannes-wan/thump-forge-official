@@ -13,13 +13,13 @@ Blend the compressed bass with your clean signal. Choose a preamp and play throu
 
 [Download Community Edition](https://hannes-software.com/thump-forge/download/) · [Watch demo](https://hannes-software.com/watch/thump-forge/) · [Product guide](https://hannes-software.com/thump-forge/) · [Help](https://hannes-software.com/thump-forge/help/) · [Report a bug](https://github.com/hannes-wan/thump-forge-official/issues/new?template=bug_report.yml)
 
-## Download Thump Forge 0.1.13
+## Download Thump Forge 0.1.14
 
 | Platform | Package | Use it when |
 | --- | --- | --- |
-| Linux x64 (APPIMAGE) | [thump-forge-0.1.13-linux-x64.AppImage](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.13/thump-forge-0.1.13-linux-x64.AppImage) | Portable Linux desktop package |
-| macOS universal | [thump-forge-0.1.13-macos-universal.dmg](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.13/thump-forge-0.1.13-macos-universal.dmg) | macOS disk image |
-| Windows x64 | [thump-forge-0.1.13-windows-x64-setup.exe](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.13/thump-forge-0.1.13-windows-x64-setup.exe) | Guided Windows installer |
+| Linux x64 (APPIMAGE) | [thump-forge-0.1.14-linux-x64.AppImage](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.14/thump-forge-0.1.14-linux-x64.AppImage) | Portable Linux desktop package |
+| macOS universal | [thump-forge-0.1.14-macos-universal.dmg](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.14/thump-forge-0.1.14-macos-universal.dmg) | macOS disk image |
+| Windows x64 | [thump-forge-0.1.14-windows-x64-setup.exe](https://github.com/hannes-wan/thump-forge-official/releases/download/v0.1.14/thump-forge-0.1.14-windows-x64-setup.exe) | Guided Windows installer |
 
 Checksums, installation notes, and the complete platform matrix live on the [official download page](https://hannes-software.com/thump-forge/download/).
 
@@ -84,25 +84,25 @@ Optional licensed workflows are available for people who need the expanded featu
 
 ### 16-module visual bass effects rack
 
-![16-module visual bass effects rack — Thump Forge](https://images.hannes-software.com/assets/thump-forge/screenshots/thump-modules-rack-01-36b051aa97.webp)
+![16-module visual bass effects rack — Thump Forge](https://images.hannes-software.com/assets/thump-forge/screenshots/thump-modules-rack-01-31816f1af9.webp)
 
 Reorderable 16-module bass rack · Clean DI, Warm Tube, Vintage SVT
 
 ### SVT Crunch preamp and cabinet
 
-![SVT Crunch preamp and cabinet — Thump Forge](https://images.hannes-software.com/assets/thump-forge/screenshots/thump-svt-crunch-01-c9747f2fbd.webp)
+![SVT Crunch preamp and cabinet — Thump Forge](https://images.hannes-software.com/assets/thump-forge/screenshots/thump-svt-crunch-01-d1a5618507.webp)
 
 Adjust gain, grit and tone, then choose a cabinet for the Vintage SVT sound.
 
 ### Four-band bass EQ and live spectrum
 
-![Four-band bass EQ and live spectrum — Thump Forge](https://images.hannes-software.com/assets/thump-forge/screenshots/thump-eq-spectrum-01-afff4777df.webp)
+![Four-band bass EQ and live spectrum — Thump Forge](https://images.hannes-software.com/assets/thump-forge/screenshots/thump-eq-spectrum-01-3c146ba388.webp)
 
 Low 60 Hz, Low mid 250 Hz, High mid 900 Hz, High 4 kHz, and a 32 Hz high-pass filter displayed over the live frequency curve below parallel compression.
 
 ### Built-in 5-string BEADG bass tuner
 
-![Built-in 5-string BEADG bass tuner — Thump Forge](https://images.hannes-software.com/assets/thump-forge/screenshots/thump-bass-tuner-01-0bea3d8e53.webp)
+![Built-in 5-string BEADG bass tuner — Thump Forge](https://images.hannes-software.com/assets/thump-forge/screenshots/thump-bass-tuner-01-6eefa9e535.webp)
 
 Pre-effects instrument pitch tracking overlay with a live needle display and standard B-E-A-D-G five-string reference indicators.
 
@@ -154,6 +154,13 @@ The website downloads include the standalone app and VST3 for Windows x64, macOS
 <summary><strong>Will changing the VST3 settings in a mix overwrite my standalone presets?</strong></summary>
 
 No. Your DAW saves the plug-in settings with that project. The presets you saved in the standalone app stay as they were.
+
+</details>
+
+<details>
+<summary><strong>Why do I hear two bass sounds when I play through a bass amp VST?</strong></summary>
+
+Your interface may be playing the dry bass while your DAW plays the amp sound. Insert Thump Forge VST3 on the bass audio track and enable input monitoring in the DAW. Turn down direct monitoring on the interface. Play a note, then bypass the plug-in to compare the clean and processed sounds one at a time.
 
 </details>
 
